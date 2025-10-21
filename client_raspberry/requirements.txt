@@ -1,0 +1,14 @@
+pyaudio==0.2.14
+websockets==12.0
+numpy==1.26.2
+pydantic==2.5.0
+requests==2.31.0
+
+# VAD (Voice Activity Detection)
+webrtcvad==2.0.10
+
+# Compression audio Opus
+opuslib==3.0.1
+
+# Optionnel: Wake-word production (nécessite clé API Picovoice)
+# pvporcupine==3.0.0

@@ -1,0 +1,28 @@
+# FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+websockets==12.0
+
+# Audio processing
+numpy==1.26.0
+soundfile==0.12.1
+pydub==0.25.1
+librosa==0.10.1
+
+# STT (Speech-to-Text) - TEMPORAIREMENT DÉSACTIVÉ (problème PyAV)
+# faster-whisper==0.10.0
+
+# Voice Recognition & Authentication
+Resemblyzer==0.1.1.dev0
+webrtcvad==2.0.10
+sqlalchemy==2.0.23
+
+# Utilities
+httpx==0.25.1
+pydantic==2.4.2
+pydantic-settings==2.0.3
+python-jose[cryptography]==3.3.0
+
+# Logging
+structlog==23.2.0
